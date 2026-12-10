@@ -1,0 +1,7 @@
+{
+    "uuid": "microverse@pluto",
+    "name": "Microverse",
+    "description": "An autonomous civilisation living within your desktop.",
+    "shell-version": ["50"],
+    "version": 1
+}
